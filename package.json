@@ -4,9 +4,17 @@
   "description": "TokenPlus project API keys, model discovery and optional balance display for Magpie",
   "type": "module",
   "main": "./index.mjs",
-  "files": ["index.mjs", "balance.mjs", "browser.mjs", "README.md"],
+  "files": ["index.mjs", "balance.mjs", "browser.mjs", "README.md", "LICENSE"],
   "homepage": "https://www.tokenplus.cn/docs",
-  "keywords": ["magpie", "opencode-plugin", "tokenplus"],
-  "magpie": { "icon": "https://www.tokenplus.cn/tokenplus-favicon.ico" },
+  "repository": { "type": "git", "url": "git+https://github.com/TanCan1998/magpie-provider-tokenplus.git" },
+  "keywords": ["magpie", "magpie-plugin", "opencode-plugin", "tokenplus"],
+  "magpie": {
+    "icon": "https://www.tokenplus.cn/tokenplus-favicon.ico",
+    "name": "TokenPlus",
+    "summary": {
+      "en": "TokenPlus project API keys: live model discovery, signed Chat, Responses and Messages requests, and an optional browser sign-in showing cash, voucher-aware credit and the remaining percentage.",
+      "zh": "TokenPlus 项目 API Key 接入：实时发现模型，签名转发 Chat/Responses/Messages，可选浏览器登录显示现金、含代金券的有效额度与总额度剩余百分比。"
+    }
+  },
   "scripts": { "test": "node --test index.test.mjs" }
 }
