@@ -4,14 +4,16 @@
 
 ## 安装与登录
 
-在本目录运行：
+从 GitHub 安装：
 
 ```powershell
-magpie plugin add .
+magpie plugin add github:TanCan1998/magpie-provider-tokenplus
 magpie plugin login tokenplus
 magpie provider refresh tokenplus
 magpie provider set tokenplus billing=payg
 ```
+
+在本目录开发时用 `magpie plugin add .`，本地目录安装会引用该目录，移动后需重新安装。
 
 登录只有一条入口，分两步：
 
