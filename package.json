@@ -1,0 +1,12 @@
+{
+  "name": "magpie-provider-tokenplus",
+  "version": "0.3.0",
+  "description": "TokenPlus project API keys, model discovery and optional balance display for Magpie",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "balance.mjs", "browser.mjs", "README.md"],
+  "homepage": "https://www.tokenplus.cn/docs",
+  "keywords": ["magpie", "opencode-plugin", "tokenplus"],
+  "magpie": { "icon": "https://www.tokenplus.cn/tokenplus-favicon.ico" },
+  "scripts": { "test": "node --test index.test.mjs" }
+}
